@@ -91,7 +91,7 @@ class GridWorld:
         if not self.in_bounds(candidate):
             return state, self.r_boundary
 
-        # 进入障碍：状态不变，给障碍惩罚
+        # 进入障碍：给障碍惩罚
         if self.is_forbidden(candidate):
             return state, self.r_forbidden
 
